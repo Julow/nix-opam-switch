@@ -8,8 +8,8 @@ let
   # TODO: Fetch something when I have network
   recent_nixpkgs = fetchTarball {
     url =
-      "https://github.com/NixOS/nixpkgs/archive/13043924aaa7375ce482ebe2494338e058282925.tar.gz";
-    sha256 = "sha256:1pbv1c3syp94rh147s2nhbzfcib01blz3s7g290m43s3nk71404z";
+      "https://github.com/NixOS/nixpkgs/archive/fc0e35c13a3fc9d5e7fe113e4f8236acaf3035ef.tar.gz";
+    sha256 = "sha256:0qzl8cf0l5812hlf9lcj94wffixqx8wwijap5zram09qmb9jadck";
   };
 
   find_versioned_attributes = version_of_attr: prefix: attrs:
