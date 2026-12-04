@@ -7,9 +7,11 @@ with lib;
 let
   # TODO: Fetch something when I have network
   recent_nixpkgs = fetchTarball {
+    # Check that the packages are built in the cache:
+    # https://hydra.nixos.org/search?query=ocaml_5_5
     url =
-      "https://github.com/NixOS/nixpkgs/archive/fc0e35c13a3fc9d5e7fe113e4f8236acaf3035ef.tar.gz";
-    sha256 = "sha256:0qzl8cf0l5812hlf9lcj94wffixqx8wwijap5zram09qmb9jadck";
+      "https://github.com/NixOS/nixpkgs/archive/88895805fb77651bb079c61f70592064093a66bf.tar.gz";
+    sha256 = "sha256:0nbngssxvrrjlmsjjy7babb03f4r0r5v1z4j1jj90ij3ckm669g1";
   };
 
   find_versioned_attributes = version_of_attr: prefix: attrs:
